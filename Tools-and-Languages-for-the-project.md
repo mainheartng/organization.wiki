@@ -4,6 +4,7 @@
 4. Landing - React, and Redux
 5. Database - Postgres
 6. Server - Linux DO
+7. Tests - Jest
 
 
 Meetings
